@@ -42,7 +42,7 @@ public sealed record LocalVoiceModel(string Name, string Title, long Size, strin
 /// <para>Kokoro-82M (Apache-2.0): the most natural open voice that runs comfortably on a laptop CPU
 /// in October 2026, about 0.3 to 0.4 times real time on four threads. The full-precision export is
 /// used on purpose: ONNX Runtime runs the int8 one about three times slower on x64 CPUs.</para>
-/// <para>Size and hash are of the sherpa-onnx release asset as of October 2026. If upstream
+/// <para>Size and hash are of the sherpa-onnx release asset as re-uploaded on 26 October 2026. If upstream
 /// re-uploads it the download fails its check; point settings.speech.localModelPath at an unpacked
 /// copy instead.</para>
 /// </remarks>
@@ -58,8 +58,8 @@ public static class LocalVoiceModels
     public static LocalVoiceModel Kokoro { get; } = new(
         DefaultModel,
         "Kokoro v1.0",
-        349_906_910,
-        "c5f7e2d2caf082bc1d20fb70334a61d99d20b484500aad32e7cf84c128ea3298",
+        349_886_476,
+        "60703707bc05ccd48d60e1eb723f38b07d6e474795a0b6a588d7220400e0f7a4",
         401_000_000,
         [
             new("af_heart", 3, "Heart", "en-US", Female: true),
